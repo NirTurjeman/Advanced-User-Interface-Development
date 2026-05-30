@@ -48,6 +48,12 @@ Screens:
 - `MainWarehouseActivity` - shows all orders from `OrderManager` with order number, requester name, item count, and status.
 - `OrderDetailsActivity` - shows ordered parts and lets the worker mark the order as in progress, ready, or collected through `OrderManager`.
 
+## Demo Video
+
+The project demonstration video is included in the repository:
+
+[Screen Recording 2026-05-30 at 20.45.54.mov](<Screen Recording 2026-05-30 at 20.45.54.mov>)
+
 ## Running the Apps
 
 Open the project in Android Studio and let Gradle sync.
